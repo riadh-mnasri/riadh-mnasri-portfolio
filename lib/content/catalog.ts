@@ -265,6 +265,14 @@ const categoriesFr: CatalogCategory[] = [
         repoUrl: repo("missionmatch"),
       },
       {
+        slug: "coding-dojo-katas",
+        name: "Coding Dojo Katas",
+        desc: "Les 61 katas de codingdojo.org résolus en Kotlin et en TDD strict : chaque étape rouge, verte ou de refactor est un commit, un garde-fou refuse les étapes hors cycle et la CI relit tout l'historique. Chaque kata est documenté en français et en anglais, écarts compris.",
+        tags: ["TDD strict", "katas", "legacy et golden master", "concurrence", "historique vérifié"],
+        techStack: ["Kotlin", "JUnit 5", "Coroutines"],
+        repoUrl: repo("coding-dojo-katas"),
+      },
+      {
         slug: "riskbridge",
         name: "RiskBridge",
         desc: "POC de système d'information pour le courtage en assurance-crédit : backend Kotlin hexagonal développé en TDD et frontend Angular consommant les mêmes cas d'usage métier, données de démonstration uniquement.",
@@ -745,6 +753,14 @@ const categoriesEn: CatalogCategory[] = [
         tags: ["DDD", "hexagonal architecture", "Kafka", "Terraform", "TDD/BDD"],
         techStack: ["Kotlin", "Kafka", "Terraform"],
         repoUrl: repo("missionmatch"),
+      },
+      {
+        slug: "coding-dojo-katas",
+        name: "Coding Dojo Katas",
+        desc: "The 61 codingdojo.org katas solved in Kotlin with strict TDD: every red, green or refactor step is a commit, a guard refuses out-of-cycle steps and CI re-reads the whole history. Each kata is documented in French and English, slips included.",
+        tags: ["strict TDD", "katas", "legacy and golden master", "concurrency", "verified history"],
+        techStack: ["Kotlin", "JUnit 5", "Coroutines"],
+        repoUrl: repo("coding-dojo-katas"),
       },
       {
         slug: "riskbridge",

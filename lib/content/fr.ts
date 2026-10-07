@@ -544,6 +544,12 @@ export const fr: PortfolioContent = {
         url: "https://github.com/riadh-mnasri/missionmatch",
       },
       {
+        title: "coding-dojo-katas",
+        desc: "Les 61 katas de codingdojo.org en Kotlin et en TDD strict : un commit par étape rouge/vert/refactor, vérifié par la CI",
+        tags: ["Kotlin", "TDD", "Craft"],
+        url: "https://github.com/riadh-mnasri/coding-dojo-katas",
+      },
+      {
         title: "hexray",
         desc: "CLI d'audit d'architecture hexagonale/DDD (TypeScript + Kotlin), rapports générés par agent IA",
         tags: ["CLI", "Architecture", "AI"],
