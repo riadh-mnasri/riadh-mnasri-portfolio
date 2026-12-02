@@ -508,12 +508,6 @@ export const fr: PortfolioContent = {
         url: "https://certclaude.vercel.app",
       },
       {
-        title: "Atelier CFP",
-        desc: "Atelier pour choisir un angle de conférence, rédiger une proposition et exporter son dossier en Markdown.",
-        tags: ["Conférences", "CFP"],
-        url: "https://atelier-cfp.vercel.app/",
-      },
-      {
         title: "Stock Market Starter",
         desc: "Parcours d’initiation à la Bourse avec exercices sur les ETF, simulation d’ordres et cas pratique guidé.",
         tags: ["Finance", "Simulation"],
@@ -524,12 +518,6 @@ export const fr: PortfolioContent = {
         desc: "Dialogues audio du niveau A2 au B2, avec transcriptions synchronisées, traduction française et quiz corrigés.",
         tags: ["Audio", "PWA"],
         url: "https://englishonair.vercel.app",
-      },
-      {
-        title: "L’Atelier des prompts",
-        desc: "Guide interactif bilingue avec cas pratiques et consignes réutilisables pour Claude, Codex et GitHub Copilot.",
-        tags: ["Claude", "Codex", "GitHub Copilot"],
-        url: "https://latelier-des-prompts.vercel.app/",
       },
       {
         title: "terraform-change-review",
