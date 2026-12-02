@@ -502,6 +502,30 @@ export const fr: PortfolioContent = {
     blogLabel: "riadhmnasri.fr",
     items: [
       {
+        title: "Claude Cert Studio",
+        desc: "Préparation aux parcours Developer et Architect de Claude avec des ateliers et des examens blancs chronométrés.",
+        tags: ["Claude", "MCP", "Formation"],
+        url: "https://certclaude.vercel.app",
+      },
+      {
+        title: "Atelier CFP",
+        desc: "Atelier pour choisir un angle de conférence, rédiger une proposition et exporter son dossier en Markdown.",
+        tags: ["Conférences", "CFP"],
+        url: "https://atelier-cfp.vercel.app/",
+      },
+      {
+        title: "Stock Market Starter",
+        desc: "Parcours d’initiation à la Bourse avec exercices sur les ETF, simulation d’ordres et cas pratique guidé.",
+        tags: ["Finance", "Simulation"],
+        url: "https://stock-market-starter.vercel.app",
+      },
+      {
+        title: "English on Air",
+        desc: "Dialogues audio du niveau A2 au B2, avec transcriptions synchronisées, traduction française et quiz corrigés.",
+        tags: ["Audio", "PWA"],
+        url: "https://englishonair.vercel.app",
+      },
+      {
         title: "L’Atelier des prompts",
         desc: "Guide interactif bilingue avec cas pratiques et consignes réutilisables pour Claude, Codex et GitHub Copilot.",
         tags: ["Claude", "Codex", "GitHub Copilot"],
