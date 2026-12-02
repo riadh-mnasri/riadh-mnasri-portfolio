@@ -5,7 +5,7 @@
 
 ---
 
-Ce portfolio bilingue présente aux équipes qui recherchent un tech lead ou un architecte freelance mes missions, mes projets open source et mes publications. Il couvre notamment la plateforme de risque de Cartan Trade, Terraform Change Review et RiaNews.
+Ce portfolio bilingue présente aux équipes qui recherchent un tech lead ou un architecte freelance mes missions, mes projets open source et mes publications. Il couvre notamment la plateforme de risque de Cartan Trade, Terraform Change Review, Claude Cert Studio et Atelier CFP.
 
 ## Portfolio officiel et production
 
