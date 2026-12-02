@@ -493,8 +493,8 @@ export const en: PortfolioContent = {
     linkedinInsightsTitle: "LinkedIn Insights",
     followersLabel: "7,780 followers",
     reactionsLabel: "reactions",
-    githubTitle: "GitHub Open Source",
-    reposLabel: "All repositories",
+    githubTitle: "Public projects",
+    reposLabel: "View my GitHub repositories",
     catalogLinkLabel: "See all my apps →",
     talksTitle: "Talks & Presentations",
     slideshareLabel: "SlideShare",
@@ -502,10 +502,22 @@ export const en: PortfolioContent = {
     blogLabel: "riadhmnasri.fr",
     items: [
       {
+        title: "L’Atelier des prompts",
+        desc: "Bilingual interactive guide with hands-on examples and reusable instructions for Claude, Codex and GitHub Copilot.",
+        tags: ["Claude", "Codex", "GitHub Copilot"],
+        url: "https://latelier-des-prompts.vercel.app/",
+      },
+      {
         title: "terraform-change-review",
-        desc: "Reviews Terraform plans in Claude Code and CI, with evidence for each finding and targeted Google Cloud checks.",
-        tags: ["Terraform", "Java 17", "MCP", "Apache-2.0"],
+        desc: "Terraform plan review in Kotlin/JVM. The same deterministic rules power the CI command-line tool and the read-only MCP server for Claude Code.",
+        tags: ["Kotlin", "Terraform", "MCP"],
         url: "https://github.com/riadh-mnasri/terraform-change-review",
+      },
+      {
+        title: "RiaNews",
+        desc: "An installable mobile news app with topic-based summaries and a redesigned layout for easier reading.",
+        tags: ["Next.js", "PWA", "Claude API"],
+        url: "https://rianews.vercel.app",
       },
       {
         title: "claude-agentic-handbook",
@@ -515,8 +527,8 @@ export const en: PortfolioContent = {
       },
       {
         title: "coding-dojo-katas",
-        desc: "Test-first Kotlin solutions to coding dojo katas, with TDD steps and design decisions documented in French and English.",
-        tags: ["Kotlin", "TDD", "MIT"],
+        desc: "The 61 codingdojo.org katas in Kotlin with strict TDD: one commit per red/green/refactor step, checked by CI",
+        tags: ["Kotlin", "TDD", "Craft"],
         url: "https://github.com/riadh-mnasri/coding-dojo-katas",
       },
       {
@@ -542,12 +554,6 @@ export const en: PortfolioContent = {
         desc: "Reference app for DDD, Hexagonal, TDD/BDD and Kafka - Kotlin/Spring Boot + Angular, Terraform/AWS",
         tags: ["Kotlin", "DDD", "Kafka"],
         url: "https://github.com/riadh-mnasri/missionmatch",
-      },
-      {
-        title: "coding-dojo-katas",
-        desc: "The 61 codingdojo.org katas in Kotlin with strict TDD: one commit per red/green/refactor step, checked by CI",
-        tags: ["Kotlin", "TDD", "Craft"],
-        url: "https://github.com/riadh-mnasri/coding-dojo-katas",
       },
       {
         title: "hexray",

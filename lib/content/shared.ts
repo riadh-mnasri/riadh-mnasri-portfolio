@@ -34,6 +34,18 @@ export const certifications: CertificationItem[] = [
 
 export const blogPosts = [
   {
+    title: "Claude Code et Git worktree : deux sessions, un seul dépôt",
+    date: "18 novembre 2026",
+    tags: ["Claude Code", "Git"],
+    url: "https://riadhmnasri.fr/fr/blog/claude-code-worktrees-git-travailler-en-parallele",
+  },
+  {
+    title: "Evals d’agents IA : comment tester un workflow avec Claude",
+    date: "17 novembre 2026",
+    tags: ["Claude Code", "Évaluation"],
+    url: "https://riadhmnasri.fr/fr/blog/evals-workflow-agentique-claude",
+  },
+  {
     title: "Le calcul Elo : l'algorithme derrière un classement qui s'auto-corrige",
     date: "30 septembre 2026",
     tags: ["Algorithmes", "Échecs"],

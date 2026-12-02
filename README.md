@@ -5,6 +5,8 @@
 
 ---
 
+Ce portfolio bilingue présente aux équipes qui recherchent un tech lead ou un architecte freelance mes missions, mes projets open source et mes publications. Il couvre notamment la plateforme de risque de Cartan Trade, Terraform Change Review et RiaNews.
+
 ## Portfolio officiel et production
 
 Ce dépôt (`riadh-mnasri-portfolio`) est le dépôt officiel du portfolio de Riadh MNASRI. La branche `main` alimente le projet Vercel `riadh-mnasri-portfolio` en production.
@@ -36,7 +38,7 @@ Les variantes `www` des deux domaines sont également configurées sur Vercel.
 - **AI & Innovation** : Section dédiée IA : outils maîtrisés, parcours, thought leadership
 - **Why Me** : 3 différenciateurs : Vision Stratégique · Performance · AI-Ready
 - **Skills** : 6 catégories tech + 5 domaines métier (Finance, Énergie, Retail, Justice, Conseil)
-- **Experience** : SGCIB, GRTgaz, Casino, Ministère de la Justice, WeHighTech
+- **Experience** : Cartan Trade, SGCIB, GRTgaz, Casino, Ministère de la Justice, WeHighTech
 - **Education** : Executive MBA École Polytechnique (featured) + certif + ingénieur
 - **Projects** : GitHub repos · LinkedIn posts · Talks SlideShare · Blog
 - **Certifications** : 19 certifications (Anthropic, Google Cloud, VMware, Sun, Coursera...)
