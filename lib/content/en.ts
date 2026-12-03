@@ -502,6 +502,24 @@ export const en: PortfolioContent = {
     blogLabel: "riadhmnasri.fr",
     items: [
       {
+        title: "Agent Studio",
+        desc: "A local web console for running and tracking Codex and Claude Code sessions, with task history and project context saving.",
+        tags: ["Python", "JavaScript", "Claude Code", "Codex"],
+        url: "https://github.com/riadh-mnasri/agent-studio",
+      },
+      {
+        title: "Hands-on Claude Code Training",
+        desc: "A hands-on course from a Kotlin ticket to tests, with a Java RAG lab and an MCP example using fictitious data.",
+        tags: ["Kotlin", "Spring AI", "MCP"],
+        url: "https://github.com/riadh-mnasri/formation-claude",
+      },
+      {
+        title: "RiaTodo",
+        desc: "An installable mobile to-do list with three priority levels and offline access.",
+        tags: ["Next.js", "TypeScript", "PWA"],
+        url: "https://riatodo.vercel.app",
+      },
+      {
         title: "Claude Cert Studio",
         desc: "Preparation for Claude Developer and Architect tracks with hands-on labs and timed mock exams.",
         tags: ["Claude", "MCP", "Training"],
