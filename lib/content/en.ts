@@ -502,6 +502,12 @@ export const en: PortfolioContent = {
     blogLabel: "riadhmnasri.fr",
     items: [
       {
+        title: "RiaInvestor",
+        desc: "Market dashboard with simulators for position sizing and recurring contributions.",
+        tags: ["Next.js", "TypeScript", "Recharts"],
+        url: "https://github.com/riadh-mnasri/investment-advisor",
+      },
+      {
         title: "Agent Studio",
         desc: "A local web console for running and tracking Codex and Claude Code sessions, with task history and project context saving.",
         tags: ["Python", "JavaScript", "Claude Code", "Codex"],

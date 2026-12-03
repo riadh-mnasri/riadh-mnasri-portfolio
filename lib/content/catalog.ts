@@ -38,6 +38,15 @@ const categoriesFr: CatalogCategory[] = [
     label: "Vie de famille",
     apps: [
       {
+        slug: "riatodo",
+        name: "RiaTodo",
+        desc: "Liste de tâches mobile avec trois niveaux de priorité et accès hors ligne.",
+        tags: ["RiaTodo"],
+        techStack: ["Next.js", "TypeScript", "PWA"],
+        repoUrl: repo("riatodo"),
+        liveUrl: "https://riatodo.vercel.app",
+      },
+      {
         slug: "eat-wise",
         name: "EatWise",
         desc: "Application de suggestion de repas qui élimine la charge mentale quotidienne du \"qu'est-ce qu'on mange ce soir\", en production et utilisée au quotidien par une vraie famille.",
@@ -122,15 +131,6 @@ const categoriesFr: CatalogCategory[] = [
     label: "Échecs & technologie",
     apps: [
       {
-        slug: "riachess",
-        name: "RiaChess",
-        desc: "Académie d'échecs 100% en ligne (riachess.com) pensée pour les débutants adultes puis enfants : leçons interactives, puzzle du jour, espace membre avec XP et badges, parties et tournois entre membres, coaching en direct par abonnement premium.",
-        tags: ["académie en ligne", "leçons interactives", "espace membre", "coaching premium"],
-        techStack: ["Next.js", "TypeScript", "PostgreSQL", "Stripe"],
-        repoUrl: repo("riachess"),
-        liveUrl: "https://riachess.com",
-      },
-      {
         slug: "elo-chess-planner",
         name: "EloChessPlanner",
         desc: "Outil d'organisation de tournois d'échecs Suisse FIDE : import des classements Elo (chess.com, Lichess, CSV, FFE) et génération automatique de l'appariement round par round, utilisé pour de vrais tournois de club.",
@@ -147,15 +147,6 @@ const categoriesFr: CatalogCategory[] = [
         techStack: ["Next.js", "TypeScript", "Stockfish WASM"],
         repoUrl: repo("openingbook"),
         liveUrl: "https://openingbook-tau.vercel.app",
-      },
-      {
-        slug: "chesscoach-ai",
-        name: "ChessCoach.ai",
-        desc: "Coach d'échecs IA qui analyse automatiquement les parties jouées via Stockfish et affiche un tableau de bord des points faibles par ouverture, phase de jeu et type d'erreur.",
-        tags: ["coach échecs IA", "analyse Stockfish", "dashboard de progression", "IA appliquée"],
-        techStack: ["Next.js", "TypeScript", "Stockfish"],
-        repoUrl: repo("chesscoach-ai"),
-        liveUrl: "https://chesscoach-ai-drab.vercel.app",
       },
       {
         slug: "pgnify",
@@ -208,6 +199,23 @@ const categoriesFr: CatalogCategory[] = [
     slug: "finance-risque",
     label: "Finance & gestion des risques",
     apps: [
+      {
+        slug: "investment-advisor",
+        name: "RiaInvestor",
+        desc: "Tableau de suivi des marchés avec simulateurs de taille de position et de versements réguliers.",
+        tags: ["RiaInvestor"],
+        techStack: ["Next.js", "TypeScript", "Recharts"],
+        repoUrl: repo("investment-advisor"),
+      },
+      {
+        slug: "market-fieldbook",
+        name: "Stock Market Starter",
+        desc: "Introduction à la Bourse avec cas pratique guidé et ordres simulés.",
+        tags: ["Stock Market Starter"],
+        techStack: ["HTML", "CSS", "JavaScript"],
+        repoUrl: repo("market-fieldbook"),
+        liveUrl: "https://market-fieldbook.vercel.app",
+      },
       {
         slug: "finance-for-engineers",
         name: "Finance for Engineers",
@@ -345,15 +353,6 @@ const categoriesFr: CatalogCategory[] = [
         liveUrl: "https://promocode-five.vercel.app",
       },
       {
-        slug: "talk-reps",
-        name: "talk-reps",
-        desc: "Banque de scripts courts (accroche, points clés, chute) pour s'entraîner à parler devant caméra ou micro, avec enregistrement et relecture 100% locales dans le navigateur.",
-        tags: ["prise de parole", "enregistrement navigateur", "MediaRecorder", "contenu vidéo"],
-        techStack: ["Next.js", "TypeScript"],
-        repoUrl: repo("talk-reps"),
-        liveUrl: "https://talk-reps.vercel.app",
-      },
-      {
         slug: "aceready",
         name: "AceReady",
         desc: "Entraînement aux entretiens techniques Java, Cloud, Data et IA : questions posées comme en vrai entretien, correction avec les pièges classiques, suivi de progression par thème, pensé comme vitrine de compétence.",
@@ -386,6 +385,15 @@ const categoriesFr: CatalogCategory[] = [
     slug: "langues",
     label: "Apprentissage des langues",
     apps: [
+      {
+        slug: "englishonair",
+        name: "English on Air",
+        desc: "Dialogues audio A2 à B2 avec transcriptions et quiz.",
+        tags: ["English on Air"],
+        techStack: ["HTML", "CSS", "JavaScript"],
+        repoUrl: repo("englishonair"),
+        liveUrl: "https://englishonair.vercel.app",
+      },
       {
         slug: "chatterway",
         name: "Chatterway",
@@ -420,6 +428,40 @@ const categoriesFr: CatalogCategory[] = [
     label: "Outils pour développeurs",
     apps: [
       {
+        slug: "agent-studio",
+        name: "Agent Studio",
+        desc: "Console locale pour suivre les sessions Codex et Claude Code.",
+        tags: ["Agent Studio"],
+        techStack: ["Python", "JavaScript"],
+        repoUrl: repo("agent-studio"),
+      },
+      {
+        slug: "formation-claude",
+        name: "Formation pratique Claude Code",
+        desc: "Exercices reproductibles sur Claude Code, RAG et MCP.",
+        tags: ["Claude Code", "RAG", "MCP"],
+        techStack: ["Kotlin", "Java", "MCP"],
+        repoUrl: repo("formation-claude"),
+      },
+      {
+        slug: "claude-cert-studio",
+        name: "Claude Cert Studio",
+        desc: "Ateliers et examens blancs pour les parcours Claude Developer et Architect.",
+        tags: ["Claude Cert Studio"],
+        techStack: ["HTML", "CSS", "JavaScript"],
+        repoUrl: repo("claude-cert-studio"),
+        liveUrl: "https://certclaude.vercel.app",
+      },
+      {
+        slug: "rianews",
+        name: "RiaNews",
+        desc: "Application d’actualité installable avec un fil par thème.",
+        tags: ["RiaNews"],
+        techStack: ["Next.js", "TypeScript", "PWA"],
+        repoUrl: repo("rianews"),
+        liveUrl: "https://rianews.vercel.app",
+      },
+      {
         slug: "kortex",
         name: "Kortex",
         desc: "Application de révision de Kotlin en répétition espacée avec gamification et contenu bilingue, conçue comme modèle réplicable pour d'autres stacks techniques.",
@@ -453,15 +495,6 @@ const categoriesFr: CatalogCategory[] = [
         tags: ["apprentissage Rust", "async", "clippy-clean", "exemples testés"],
         techStack: ["Rust"],
         repoUrl: repo("learning-rust"),
-      },
-      {
-        slug: "tech-pulse",
-        name: "tech-pulse",
-        desc: "Agrégateur de veille technologique (Hacker News, Reddit, GitHub Trending, flux RSS) avec un résumé quotidien par thème généré par l'API Claude, pour rester à jour sans se noyer dans le flux.",
-        tags: ["veille technologique", "agrégation RSS", "résumé IA", "next-intl"],
-        techStack: ["Next.js", "TypeScript"],
-        repoUrl: repo("tech-pulse"),
-        liveUrl: "https://tech-pulse-weld.vercel.app",
       },
       {
         slug: "ffe-mcp",
@@ -509,15 +542,6 @@ const categoriesFr: CatalogCategory[] = [
         techStack: ["Next.js", "Redis"],
         repoUrl: repo("conduct"),
       },
-      {
-        slug: "ruche",
-        name: "Ruche",
-        desc: "Emploi du temps hebdomadaire des tâches familiales : qui fait quoi, avancement par personne et équilibre de la charge, avec tableau de bord de répartition et série de jours consécutifs.",
-        tags: ["tâches familiales", "équilibre de la charge", "tableau de bord", "app familiale"],
-        techStack: ["Next.js", "TypeScript", "Supabase"],
-        repoUrl: repo("ruche"),
-        liveUrl: "https://ruche-zeta.vercel.app",
-      },
     ],
   },
 ];
@@ -527,6 +551,15 @@ const categoriesEn: CatalogCategory[] = [
     slug: "family",
     label: "Family life",
     apps: [
+      {
+        slug: "riatodo",
+        name: "RiaTodo",
+        desc: "Mobile to-do list with three priority levels and offline access.",
+        tags: ["RiaTodo"],
+        techStack: ["Next.js", "TypeScript", "PWA"],
+        repoUrl: repo("riatodo"),
+        liveUrl: "https://riatodo.vercel.app",
+      },
       {
         slug: "eat-wise",
         name: "EatWise",
@@ -612,15 +645,6 @@ const categoriesEn: CatalogCategory[] = [
     label: "Chess & technology",
     apps: [
       {
-        slug: "riachess",
-        name: "RiaChess",
-        desc: "Fully online chess academy (riachess.com) built for adult beginners first, then kids: interactive lessons, daily puzzle, a member area with XP and badges, games and tournaments between members, live coaching via premium subscription.",
-        tags: ["online academy", "interactive lessons", "member area", "premium coaching"],
-        techStack: ["Next.js", "TypeScript", "PostgreSQL", "Stripe"],
-        repoUrl: repo("riachess"),
-        liveUrl: "https://riachess.com",
-      },
-      {
         slug: "elo-chess-planner",
         name: "EloChessPlanner",
         desc: "Swiss FIDE chess tournament organizer: imports Elo ratings (chess.com, Lichess, CSV, FFE) and generates round-by-round Swiss pairing automatically, used for real club tournaments.",
@@ -637,15 +661,6 @@ const categoriesEn: CatalogCategory[] = [
         techStack: ["Next.js", "TypeScript", "Stockfish WASM"],
         repoUrl: repo("openingbook"),
         liveUrl: "https://openingbook-tau.vercel.app",
-      },
-      {
-        slug: "chesscoach-ai",
-        name: "ChessCoach.ai",
-        desc: "AI chess coach that automatically analyzes played games via Stockfish and surfaces a weakness dashboard by opening, game phase, and blunder type.",
-        tags: ["AI chess coach", "Stockfish analysis", "progress dashboard", "applied AI"],
-        techStack: ["Next.js", "TypeScript", "Stockfish"],
-        repoUrl: repo("chesscoach-ai"),
-        liveUrl: "https://chesscoach-ai-drab.vercel.app",
       },
       {
         slug: "pgnify",
@@ -698,6 +713,23 @@ const categoriesEn: CatalogCategory[] = [
     slug: "finance-risk",
     label: "Finance & risk management",
     apps: [
+      {
+        slug: "investment-advisor",
+        name: "RiaInvestor",
+        desc: "Market dashboard with simulators for position sizing and recurring contributions.",
+        tags: ["RiaInvestor"],
+        techStack: ["Next.js", "TypeScript", "Recharts"],
+        repoUrl: repo("investment-advisor"),
+      },
+      {
+        slug: "market-fieldbook",
+        name: "Stock Market Starter",
+        desc: "French-language introduction to investing with a guided case study and simulated orders.",
+        tags: ["Stock Market Starter"],
+        techStack: ["HTML", "CSS", "JavaScript"],
+        repoUrl: repo("market-fieldbook"),
+        liveUrl: "https://market-fieldbook.vercel.app",
+      },
       {
         slug: "finance-for-engineers",
         name: "Finance for Engineers",
@@ -835,15 +867,6 @@ const categoriesEn: CatalogCategory[] = [
         liveUrl: "https://promocode-five.vercel.app",
       },
       {
-        slug: "talk-reps",
-        name: "talk-reps",
-        desc: "Bank of short scripts (hook, key points, closing line) to practice speaking in front of a camera or mic, with fully local browser recording and playback.",
-        tags: ["public speaking", "browser recording", "MediaRecorder", "video content"],
-        techStack: ["Next.js", "TypeScript"],
-        repoUrl: repo("talk-reps"),
-        liveUrl: "https://talk-reps.vercel.app",
-      },
-      {
         slug: "aceready",
         name: "AceReady",
         desc: "Training for Java, Cloud, Data and AI technical interviews: questions asked the way real interviews ask them, feedback covering classic pitfalls, per-topic progress tracking, designed as a skills showcase.",
@@ -876,6 +899,15 @@ const categoriesEn: CatalogCategory[] = [
     slug: "languages",
     label: "Language learning",
     apps: [
+      {
+        slug: "englishonair",
+        name: "English on Air",
+        desc: "A2 to B2 audio dialogues with transcripts and quizzes.",
+        tags: ["English on Air"],
+        techStack: ["HTML", "CSS", "JavaScript"],
+        repoUrl: repo("englishonair"),
+        liveUrl: "https://englishonair.vercel.app",
+      },
       {
         slug: "chatterway",
         name: "Chatterway",
@@ -910,6 +942,40 @@ const categoriesEn: CatalogCategory[] = [
     label: "Developer tools",
     apps: [
       {
+        slug: "agent-studio",
+        name: "Agent Studio",
+        desc: "Local console for monitoring Codex and Claude Code sessions.",
+        tags: ["Agent Studio"],
+        techStack: ["Python", "JavaScript"],
+        repoUrl: repo("agent-studio"),
+      },
+      {
+        slug: "formation-claude",
+        name: "Hands-on Claude Code Training",
+        desc: "Reproducible exercises on Claude Code, RAG and MCP.",
+        tags: ["Claude Code", "RAG", "MCP"],
+        techStack: ["Kotlin", "Java", "MCP"],
+        repoUrl: repo("formation-claude"),
+      },
+      {
+        slug: "claude-cert-studio",
+        name: "Claude Cert Studio",
+        desc: "Labs and mock exams for the Claude Developer and Architect tracks.",
+        tags: ["Claude Cert Studio"],
+        techStack: ["HTML", "CSS", "JavaScript"],
+        repoUrl: repo("claude-cert-studio"),
+        liveUrl: "https://certclaude.vercel.app",
+      },
+      {
+        slug: "rianews",
+        name: "RiaNews",
+        desc: "Installable news app with topic-based feeds.",
+        tags: ["RiaNews"],
+        techStack: ["Next.js", "TypeScript", "PWA"],
+        repoUrl: repo("rianews"),
+        liveUrl: "https://rianews.vercel.app",
+      },
+      {
         slug: "kortex",
         name: "Kortex",
         desc: "Kotlin spaced-repetition revision app with gamification and bilingual content, designed as a replicable model for other tech stacks.",
@@ -943,15 +1009,6 @@ const categoriesEn: CatalogCategory[] = [
         tags: ["Rust learning", "async", "clippy-clean", "tested examples"],
         techStack: ["Rust"],
         repoUrl: repo("learning-rust"),
-      },
-      {
-        slug: "tech-pulse",
-        name: "tech-pulse",
-        desc: "Tech watch aggregator (Hacker News, Reddit, GitHub Trending, RSS feeds) with a daily themed digest generated by the Claude API, to stay current without drowning in the feed.",
-        tags: ["tech watch", "RSS aggregation", "AI digest", "next-intl"],
-        techStack: ["Next.js", "TypeScript"],
-        repoUrl: repo("tech-pulse"),
-        liveUrl: "https://tech-pulse-weld.vercel.app",
       },
       {
         slug: "ffe-mcp",
@@ -998,15 +1055,6 @@ const categoriesEn: CatalogCategory[] = [
         tags: ["behavior tracking", "family app", "no real rewards", "multi-device sync"],
         techStack: ["Next.js", "Redis"],
         repoUrl: repo("conduct"),
-      },
-      {
-        slug: "ruche",
-        name: "Ruche",
-        desc: "Weekly family chore schedule: who does what, per-person progress and workload balance, with a distribution dashboard and day-streak tracking.",
-        tags: ["family chores", "workload balance", "dashboard", "family app"],
-        techStack: ["Next.js", "TypeScript", "Supabase"],
-        repoUrl: repo("ruche"),
-        liveUrl: "https://ruche-zeta.vercel.app",
       },
     ],
   },

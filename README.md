@@ -20,6 +20,8 @@ Les variantes `www` des deux domaines sont également configurées sur Vercel.
 
 La sélection de projets présente aussi Agent Studio, la formation pratique Claude Code et RiaTodo.
 
+Le catalogue d’applications renvoie aux dépôts publics et aux démos accessibles des projets récents.
+
 ## Stack
 
 | Layer | Tech |
