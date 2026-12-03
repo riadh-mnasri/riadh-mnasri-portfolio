@@ -18,6 +18,8 @@ Ce dépôt (`riadh-mnasri-portfolio`) est le dépôt officiel du portfolio de Ri
 
 Les variantes `www` des deux domaines sont également configurées sur Vercel.
 
+La sélection de projets présente aussi Agent Studio, la formation pratique Claude Code et RiaTodo.
+
 ## Stack
 
 | Layer | Tech |
