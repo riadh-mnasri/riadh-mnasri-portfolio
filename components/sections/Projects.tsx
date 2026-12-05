@@ -111,6 +111,10 @@ export function Projects() {
           className="inline-flex items-center gap-2 text-sm font-semibold text-[#D4AF37] hover:underline">
           {projects.catalogLinkLabel}
         </Link>
+        <Link href="/livre" locale={locale}
+          className="ml-8 inline-flex items-center gap-2 text-sm font-semibold text-[#D4AF37] hover:underline">
+          {projects.bookLinkLabel}
+        </Link>
       </div>
 
       {/* Talks */}

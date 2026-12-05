@@ -241,6 +241,7 @@ export interface PortfolioContent {
     githubTitle: string;
     reposLabel: string;
     catalogLinkLabel: string;
+    bookLinkLabel: string;
     talksTitle: string;
     slideshareLabel: string;
     blogTitle: string;

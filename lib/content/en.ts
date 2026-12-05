@@ -496,6 +496,7 @@ export const en: PortfolioContent = {
     githubTitle: "Public projects",
     reposLabel: "View my GitHub repositories",
     catalogLinkLabel: "See all my apps →",
+    bookLinkLabel: "My book: Déléguer à l'IA sans perdre le contrôle →",
     talksTitle: "Talks & Presentations",
     slideshareLabel: "SlideShare",
     blogTitle: "Blog Posts",
