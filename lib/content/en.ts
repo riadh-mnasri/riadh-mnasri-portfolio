@@ -189,7 +189,7 @@ export const en: PortfolioContent = {
       {
         icon: "jvm",
         category: "JVM & Languages",
-        items: ["Java 21+", "Kotlin", "Scala", "TypeScript", "Spring Boot", "Reactor"],
+        items: ["Java 21+", "Kotlin", "Scala", "TypeScript", "Spring Boot", "Reactor", "Keycloak"],
       },
       {
         icon: "cloud",
@@ -501,6 +501,12 @@ export const en: PortfolioContent = {
     blogTitle: "Blog Posts",
     blogLabel: "riadhmnasri.fr",
     items: [
+      {
+        title: "Keycloak Lab",
+        desc: "Bilingual Keycloak training in nine lessons built around an online shop, with quizzes, a configuration simulator and an OAuth 2.0, OpenID Connect and SAML comparison. Installable on mobile, usable offline.",
+        tags: ["Keycloak", "OpenID Connect", "OAuth 2.0", "PWA"],
+        url: "https://keycloak-lab.vercel.app",
+      },
       {
         title: "RiaInvestor",
         desc: "Market dashboard with simulators for position sizing and recurring contributions.",
