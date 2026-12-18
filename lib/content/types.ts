@@ -211,7 +211,7 @@ export interface PortfolioContent {
     titleHighlight: string;
     subtitle: string;
     stackLabel: string;
-    InsuranceCaseStudy: {
+    insuranceCaseStudy: {
       title: string;
       role: string;
       summary: string;

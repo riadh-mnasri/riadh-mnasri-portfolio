@@ -5,7 +5,7 @@
 
 ---
 
-Ce portfolio bilingue présente aux équipes qui recherchent un tech lead ou un architecte freelance mes missions, mes projets open source et mes publications. Il couvre notamment la plateforme de risque de Insurance, Terraform Change Review et Claude Cert Studio.
+Ce portfolio bilingue présente aux équipes qui recherchent un tech lead ou un architecte freelance mes missions, mes projets open source et mes publications. Il couvre notamment une étude de cas anonymisée dans l’assurance, Terraform Change Review et Claude Cert Studio.
 
 ## Portfolio officiel et production
 
@@ -37,16 +37,16 @@ Le catalogue d’applications renvoie aux dépôts publics et aux démos accessi
 ## Sections
 
 - **Hero** : Split layout, photo avec anneau gradient animé, compteurs, CTAs
-- **Client Logos** : Bandeau défilant Banking · GRTgaz · Casino · Justice · Polytechnique
-- **About** : Bio, KPIs chiffrés (�N/A @ Banking, N/A vélocité IA), timeline
+- **Client Logos** : Bandeau défilant GRTgaz · Casino · Justice · Polytechnique
+- **About** : Parcours et domaines d’intervention
 - **AI & Innovation** : Section dédiée IA : outils maîtrisés, parcours, thought leadership
 - **Why Me** : 3 différenciateurs : Vision Stratégique · Performance · AI-Ready
 - **Skills** : 6 catégories tech + 5 domaines métier (Finance, Énergie, Retail, Justice, Conseil)
-- **Experience** : Insurance, Banking, GRTgaz, Casino, Ministère de la Justice, WeHighTech
+- **Experience** : Assurance, banque, GRTgaz, Casino, Ministère de la Justice, WeHighTech
 - **Education** : Executive MBA École Polytechnique (featured) + certif + ingénieur
 - **Projects** : GitHub repos · LinkedIn posts · Talks SlideShare · Blog
 - **Certifications** : 19 certifications (Anthropic, Google Cloud, VMware, Sun, Coursera...)
-- **Testimonials** : Retours clients (Banking, GRTgaz, Casino)
+- **Testimonials** : Retours clients (GRTgaz, Casino)
 - **Services** : 3 offres freelance + bannière TJM 700€/j
 - **Contact** : Formulaire + liens directs
 
@@ -149,3 +149,5 @@ riadh-mnasri-portfolio/
 ---
 
 Built with [Claude Code](https://claude.ai/code) · Deployed on [Vercel](https://vercel.com)
+
+Les études de cas bancaires et assurantielles sont anonymisées. Les réglages locaux de Claude restent hors du dépôt.

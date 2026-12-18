@@ -11,7 +11,7 @@ import { getContent } from "@/lib/content";
 export function Experience() {
   const [open, setOpen] = useState<number | null>(0);
   const { experience } = getContent(useLocale());
-  const { InsuranceCaseStudy } = experience;
+  const { insuranceCaseStudy } = experience;
 
   return (
     <section id="experience" className="max-w-6xl mx-auto px-6">
@@ -86,10 +86,10 @@ export function Experience() {
       </div>
       <SectionReveal>
         <article className="glass max-w-3xl mx-auto mt-8 rounded-2xl p-6">
-          <p className="text-sm text-[#D4AF37] mb-2">{InsuranceCaseStudy.role}</p>
-          <h3 className="text-xl font-bold text-[#F1F5F9] mb-3">{InsuranceCaseStudy.title}</h3>
-          <p className="text-[#F1F5F9] mb-3">{InsuranceCaseStudy.summary}</p>
-          <p className="text-[#94A3B8] leading-relaxed">{InsuranceCaseStudy.approach}</p>
+          <p className="text-sm text-[#D4AF37] mb-2">{insuranceCaseStudy.role}</p>
+          <h3 className="text-xl font-bold text-[#F1F5F9] mb-3">{insuranceCaseStudy.title}</h3>
+          <p className="text-[#F1F5F9] mb-3">{insuranceCaseStudy.summary}</p>
+          <p className="text-[#94A3B8] leading-relaxed">{insuranceCaseStudy.approach}</p>
         </article>
       </SectionReveal>
     </section>

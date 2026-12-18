@@ -16,8 +16,8 @@ Riadh MNASRI est disponible pour des missions freelance Tech Lead / Architecte J
 
 ## Expérience récente
 
-- Tech Lead & Architect IA, Insurance (2026-présent) - plateforme de risque de crédit assurance, intégration Claude
-- Technical Leader Java Spark Azure AI, Société Générale CIB (2024-2026) - moteur de risque de contrepartie (CCR/XVA)
+- Tech Lead et architecte dans l’assurance depuis 2026
+- Tech Lead dans le secteur bancaire (2024-2026)
 - CEO & fondateur, WeHighTech (2017-présent) - société de conseil tech, missions freelance grands comptes
 - Technical Leader Fullstack, GRTgaz (2022-2024) - plateforme de distribution énergétique
 - Lead Backend Developer, Groupe Casino (2021-2022) - plateforme de campagnes et offres
