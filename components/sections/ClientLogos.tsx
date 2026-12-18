@@ -5,8 +5,6 @@ import { Icon } from "@/lib/icons";
 import { getContent } from "@/lib/content";
 
 const clients = [
-  { name: "Insurance", abbr: "Insurance", icon: "institution", color: "#A78BFA" },
-  { name: "Société Générale CIB", abbr: "Banking", icon: "finance", color: "#E31837" },
   { name: "GRTgaz", abbr: "GRTgaz", icon: "energy", color: "#38BDF8" },
   { name: "Groupe Casino", abbr: "Casino", icon: "retail", color: "#22C55E" },
   { name: "Ministère de la Justice", abbr: "Justice", icon: "justice", color: "#64748B" },

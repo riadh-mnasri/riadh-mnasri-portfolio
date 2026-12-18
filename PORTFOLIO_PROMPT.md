@@ -20,7 +20,7 @@ qu'il faut travailler avec Riadh. Chaque pixel, chaque mot, chaque animation a u
 - **20+ ans d'expérience** en développement Java/JEE et architecture d'entreprise
 - **Certifications** : Java Certified Professional, Spring Certified Professional, Kotlin Certified Developer
 - **TJM Malt** : 750 €/jour
-- **Clients** : Galeries Lafayette, Enedis, BforBank, Société Générale, Manpower, WeHighTech
+- **Clients** : Galeries Lafayette, Enedis, BforBank, Banque, Manpower, WeHighTech
 - **Communauté** : speaker JUG, Devoxx, BBL, Meetup Paris, contributeur open-source (Arctic Code Vault)
 - **Auteur** : blog technique [techpassionsharing.com](https://techpassionsharing.com), présentations SlideShare
 - **Langues** : Français natif, Anglais C1 (TOEIC 835/990)
@@ -200,7 +200,7 @@ Layout : Vertical timeline avec cards expandables
    Architecte Java
    Design architecture, leadership technique, automatisation tooling.
 
-🏦 Société Générale / Manpower / ...
+🏦 Banque / Manpower / ...
    Senior Java Developer
    Systèmes financiers enterprise, JEE, performance.
 ```
